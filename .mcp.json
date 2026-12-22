@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mia": {
+      "type": "http",
+      "url": "https://method.medicalintel.org/mcp"
+    }
+  }
+}
