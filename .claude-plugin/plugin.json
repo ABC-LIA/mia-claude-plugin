@@ -1,7 +1,7 @@
 {
   "name": "mia-method",
   "displayName": "MIA Medical Intel",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MIA Medical Intel supports research on medical literature, clinical trials, drug labels and safety data. It is designed for de-identified research only, where no protected health information (PHI) or patient identifiers are sent.",
   "author": {
     "name": "FIA Labs (Federated Intel AI LLC)",
@@ -15,5 +15,6 @@
     "literature",
     "clinical trials",
     "drug safety"
-  ]
+  ],
+  "privacyPolicyUrl": "https://medicalintel.org/privacy"
 }
